@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 900px;
+    background: #fff;
+    padding: 50px 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #667eea;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.search-box button {
+    padding: 12px 20px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-box button:hover {
+    background: #4c5fd7;
+}
+
+#result {
+    margin-top: 25px;
+}
+
+.word {
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+}
+
+.phonetic {
+    color: #666;
+    margin: 8px 0;
+}
+
+.partOfSpeech {
+    font-style: italic;
+    color: #667eea;
+    margin-top: 10px;
+}
+
+.definition {
+    margin-top: 10px;
+    line-height: 1.6;
+}
+
+.example {
+    margin-top: 10px;
+    padding: 10px;
+    background: #f4f4f4;
+    border-left: 4px solid #667eea;
+    border-radius: 5px;
+}
+
+.error {
+    color: red;
+    text-align: center;
+    margin-top: 20px;
+}
